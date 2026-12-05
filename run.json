@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-5d77bda5-5f1d-4ad3-9402-a1636bd26e7f",
+  "runId": "ota-run-8ca6e463-5edc-4505-a68d-a31d6c2e8aa8",
   "collectionId": "demo",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-05T00:30:02.241Z",
-    "endDate": "2026-12-05T00:30:23.458Z",
+    "startDate": "2026-12-05T12:30:02.687Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "307739b6ad8290122b0449997189bdbdf0810088",
@@ -14,11 +14,11 @@
     "terms": 19
   },
   "tracked": {
-    "ok": 17,
-    "failed": 2
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 19,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
